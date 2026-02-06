@@ -1,73 +1,56 @@
-# React + TypeScript + Vite
+# Impairments-Assist: AI-Powered Multi-Modal Accessibility Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**A submission for the NTU IEEE Hackathon 2026**
 
-Currently, two official plugins are available:
+Impairments-Assist is a proactive accessibility tool designed to bridge the digital gap for users with Visual, Auditory, and Cognitive impairments. By leveraging **Google Gemini AI** and **Three.js**, the platform transforms standard web content into accessible formats in real-time.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## ✨ Core Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### 🤟 Auditory Mode (SGSL Integration)
+- **3D Sign Language Avatar:** Uses a custom-built Three.js humanoid model to sign Singapore Sign Language (SGSL) glosses based on text input.
+- **Originality:** Unlike video-based solutions, this is a real-time 3D rendered model, allowing for dynamic interaction and lower bandwidth usage.
 
-## Expanding the ESLint configuration
+### 🧠 Cognitive Mode (Gemini AI)
+- **Proactive Assistance:** Tracks user interactions to detect "stuck" states (e.g., rapid hovering or lack of progress) and offers AI-powered guidance.
+- **Easy-Read Transformation:** Uses the Gemini 1.5 Flash model to simplify complex language into "plain English" or bullet points for easier processing.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+### 👁️ Visual Mode
+- **High-Contrast Narrator:** Integrated Text-to-Speech (TTS) with synchronized word highlighting to assist users with low vision or dyslexia.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+---
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## 🛠️ Tech Stack
+- **Frontend:** React 19, Vite, TypeScript, Tailwind CSS
+- **3D Engine:** Three.js
+- **Intelligence:** Google Gemini API (Generative AI SDK)
+- **Icons:** Lucide React
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+---
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## 🚀 Setup & Installation for Judges
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+To run the project locally and verify the implementation, please follow these steps:
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+### 1. Clone & Install
+```bash
+git clone https://github.com/ayman-rshd1711/Hackathon001.git
+cd impairments-assist
+npm install
+
+2. Environment Configuration
+For security, the API key is not included in the repository.
+
+Create a file named .env.local in the root folder.
+
+Copy the variable name from .env.example:
+
+Plaintext
+VITE_API_KEY=your_actual_gemini_api_key_here
+Save the file.
+
+3. Launch Development Server
+Bash
+npm run dev
+Open http://localhost:5173 in your browser.
