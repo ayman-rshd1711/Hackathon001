@@ -36,10 +36,12 @@ To run the project locally and verify the implementation, please follow these st
 ### 1. Clone & Install
 ```bash
 git clone https://github.com/ayman-rshd1711/Hackathon001.git
-cd impairments-assist
+cd Hackathon001
 npm install
+```
 
-2. Environment Configuration
+### 2. Environment Configuration
+```bash
 For security, the API key is not included in the repository.
 
 Create a file named .env.local in the root folder.
@@ -48,9 +50,12 @@ Copy the variable name from .env.example:
 
 Plaintext
 VITE_API_KEY=your_actual_gemini_api_key_here
-Save the file.
+Save the file
+```
 
-3. Launch Development Server
+### 3. Launch Development Server
+```bash
 Bash
 npm run dev
 Open http://localhost:5173 in your browser.
+```
